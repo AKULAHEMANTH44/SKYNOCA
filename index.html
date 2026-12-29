@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skynoca</title>
+    <meta name="description" content="Skynoca — calm offline voice-controlled workstation with Hey Noca wake phrase, universal installed-app messaging, Kaggle-compatible IndexedDB vault with charts, and reminders. Zero API keys or local LLMs." />
+    <meta property="og:title" content="Skynoca" />
+    <meta property="og:description" content="Skynoca — calm offline voice-controlled workstation with Hey Noca wake phrase, universal installed-app messaging, Kaggle-compatible IndexedDB vault with charts, and reminders. Zero API keys or local LLMs." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a0e12" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Skynoca" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <style>
+      html { background-color: #f5f7fa; color: #0f172a; }
+      html.dark { background-color: #07090c; color: #f3f5f7; }
+    </style>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('skydive_noca_theme_v1');
+          var isDark = saved !== 'light';
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-[#76b900]/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

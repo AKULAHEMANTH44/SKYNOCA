@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Avenir Next", "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+    --font-body: "Avenir", "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "SF Mono", "JetBrains Mono", "Cascadia Code", "Consolas", "Liberation Mono", ui-monospace, Menlo, monospace;
+
+    /* Crisp Daylight Studio Palette (Light Mode) */
+    --surface-canvas: #f5f7fa;
+    --surface-panel: #ffffff;
+    --surface-elevated: #eef1f5;
+    --line-hairline: rgba(15, 23, 42, 0.10);
+    --line-strong: rgba(15, 23, 42, 0.20);
+    --ink-primary: #0f172a;
+    --ink-secondary: #475569;
+    --ink-muted: #64748b;
+    --accent-noca: #4f8200;
+    --accent-noca-hover: #3f6800;
+    --accent-noca-fg: #ffffff;
+    --accent-noca-soft: rgba(79, 130, 0, 0.10);
+  }
+
+  .dark {
+    /* Precision Obsidian Palette (Dark Mode) */
+    --surface-canvas: #07090c;
+    --surface-panel: #0d1116;
+    --surface-elevated: #131922;
+    --line-hairline: rgba(255, 255, 255, 0.10);
+    --line-strong: rgba(255, 255, 255, 0.20);
+    --ink-primary: #f3f5f7;
+    --ink-secondary: #9aa4b2;
+    --ink-muted: #6c7684;
+    --accent-noca: #76b900;
+    --accent-noca-hover: #89d400;
+    --accent-noca-fg: #07090c;
+    --accent-noca-soft: rgba(118, 185, 0, 0.12);
+  }
+
+  html {
+    font-family: var(--font-body);
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+input[type="range"].noca-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: var(--line-strong);
+  outline: none;
+  border-radius: 1px;
+}
+
+input[type="range"].noca-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--accent-noca);
+  border: 1px solid var(--surface-canvas);
+  cursor: pointer;
+}
+
+input[type="range"].noca-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--accent-noca);
+  border: 1px solid var(--surface-canvas);
+  cursor: pointer;
+}
+
+.animate-panel-in {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Skydive × Noca",
+  "description": "Offline autonomous optical workstation inspired by NVIDIA engineering, featuring minute-rotating optical illusions, local Kaggle-compatible dataset vault, and on-device browser tools with zero API keys or cloud dependencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
